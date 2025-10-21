@@ -1,0 +1,11 @@
+---
+import Layout from '../layouts/Layout.astro';
+import ChatGPT from '../components/ChatGPT.svelte';
+
+---
+
+<Layout title="ChatBotAI">
+    <div class="mt-4">
+        <ChatGPT client:load />
+    </div>
+</Layout>
